@@ -1,6 +1,6 @@
 # Canoe Polo Scoreboard with shot clock
  -- under construction --
-## Images
+## Some pictures during building
 #### P8 LED matrix module
 [![DSC04025.jpg](https://i.postimg.cc/ZnrWkR7b/DSC04025.jpg)](https://postimg.cc/5Q24LxWT)
 #### Front view
