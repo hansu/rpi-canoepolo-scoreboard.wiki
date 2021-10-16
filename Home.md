@@ -1,5 +1,9 @@
 # Canoe Polo Scoreboard with shot clock
  -- under construction --
+
+## System Overview
+![System overview](https://raw.githubusercontent.com/hansu/rpi-canoepolo-scoreboard/6f0a7c3295ddfafb9c5e1f48285414e449aabe43/img/System_overview.drawio.png)
+
 ## Some pictures during building
 #### P8 LED matrix module
 [![DSC04025.jpg](https://i.postimg.cc/ZnrWkR7b/DSC04025.jpg)](https://postimg.cc/5Q24LxWT)
